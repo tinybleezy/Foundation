@@ -730,3 +730,44 @@ a.br-name:hover { text-decoration: underline; }
 .app.compact .we-name { display: inline; }
 .rec-take.failed .br-name { color: #ffd1a1; }
 @media (hover: none) { .br-add { width: 28px; height: 28px; } .rec-take .btn.tiny { min-height: 28px; } .rec-take { height: 34px; } }
+
+
+/* Foundation visual identity: Vanta black, silver and pink */
+:root {
+  --bg: #050506;
+  --ws: #09090c;
+  --panel: #111115;
+  --panel-2: #19191f;
+  --panel-3: #24242c;
+  --panel-4: #30303a;
+  --border: #030304;
+  --line: #41414b;
+  --text: #e6e6eb;
+  --muted: #a7a7b2;
+  --faint: #858591;
+  --accent: #ff4fa3;
+  --accent-2: #ff79ba;
+  --accent-3: #f5a6ce;
+  --claude: #d9a1c0;
+  --led: #ff5cab;
+  --knob-track: #41414b;
+  --knob-face: #292932;
+  --knob-pointer: #f1edf0;
+  --viz-color: #ff4fa3;
+  --step-a: #34343e;
+  --step-b: #493044;
+  --step-on: #ffb4d8;
+  --pr-root: #513047;
+}
+.logo-big, .logo-mark { color: var(--accent); }
+.toolbar { background: linear-gradient(#19191f, #101014); }
+.window-title { background: linear-gradient(#24242c, #19191f); }
+.window.focused .window-title { background: linear-gradient(#30212b, #211820); }
+.window.focused { box-shadow: 0 12px 36px rgba(0,0,0,.55), 0 0 0 1px rgba(255,79,163,.3); }
+.tbtn.active { color: var(--accent); background: rgba(255,79,163,.13); }
+.tbtn.play, .tbtn.play.active { color: var(--accent-2); }
+.mode-switch button.on.pat, .mode-switch button.on.song { background: #713052; color: #ffe6f2; }
+.btn.primary { background: #a93670; border-color: #61203f; color: #fff; }
+.btn.primary:hover { background: #c34483; }
+.toggle.on { color: #1b0712; background: var(--accent); }
+:focus-visible { outline-color: var(--accent); }
