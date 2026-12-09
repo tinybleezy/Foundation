@@ -158,7 +158,7 @@ export function Toolbar() {
     <div className="toolbar" role="toolbar">
       <div className="tb-group">
         <button className="tbtn logo" onClick={fileMenu} title="Menu">
-          <span className="logo-mark">◆</span><span className="logo-text">GreanTeaDawy</span><Icon name="chevronDown" size={12} />
+          <span className="logo-mark">◆</span><span className="logo-text">Foundation</span><Icon name="chevronDown" size={12} />
         </button>
         <button className="tbtn" title="Undo (Ctrl+Z)" disabled={!canUndo} onClick={st.undo}><Icon name="undo" /></button>
         <button className="tbtn" title="Redo (Ctrl+Y)" disabled={!canRedo} onClick={st.redo}><Icon name="redo" /></button>
