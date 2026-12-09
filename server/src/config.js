@@ -43,12 +43,13 @@ export function loadConfig(env = process.env) {
       ? null
       : env.ALLOWED_HOSTS
         ? env.ALLOWED_HOSTS.split(',').map((s) => s.trim()).filter(Boolean)
-        : isLoopback(host) ? ['localhost', '127.0.0.1', '[::1]'] : null,
+        : env.RENDER_EXTERNAL_HOSTNAME ? [env.RENDER_EXTERNAL_HOSTNAME]
+          : isLoopback(host) ? ['localhost', '127.0.0.1', '[::1]'] : null,
     maxUploadMb: envInt(env.MAX_UPLOAD_MB, 50, 1, 2048),
     // Express "trust proxy" (set when running behind a reverse proxy / tunnel so HTTPS + client IPs are detected)
     trustProxy: parseTrustProxy(env.TRUST_PROXY),
     sessionTtlDays: envInt(env.SESSION_TTL_DAYS, 30, 1, 3650),
-    publicUrl: env.PUBLIC_URL || '',
+    publicUrl: env.PUBLIC_URL || env.RENDER_EXTERNAL_URL || '',
     // First-run setup code for servers reachable from other machines (auto-generated if empty)
     setupCode: env.SETUP_CODE || '',
     // ffmpeg for MP3/AAC/Ogg/Opus/FLAC/ALAC/AIFF exports: a path, empty = "ffmpeg" on the PATH, "off" = disabled
